@@ -1,0 +1,13 @@
+# Virtual environment
+healthvm/
+
+# Environment variables
+.env
+
+# Chroma database
+chroma_db/
+
+# Python cache
+_pycache_/
+*.pyc
+
